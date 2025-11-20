@@ -3,6 +3,10 @@ body{
     font-family: Arial, sans-serif;
     margin: 20px;
     color: #333333;
+}
 
-    
+/* Dark mode styles */
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
 }
