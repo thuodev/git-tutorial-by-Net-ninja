@@ -5,6 +5,11 @@ body{
     color: #333333;
 }
 
+/* Dark mode button styling */
+#darkModeToggle {
+    float: right;
+}
+
 /* Dark mode styles */
 .dark-mode {
     background-color: #121212;
